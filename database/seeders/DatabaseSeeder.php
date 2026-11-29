@@ -249,5 +249,7 @@ Staff: field-facing records and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
